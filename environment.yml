@@ -1,0 +1,14 @@
+name: fs_env
+channels:
+  # 将 conda-forge 置顶，它对 M2 的原生支持（osx-arm64）最及时
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/conda-forge/
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/
+  - nodefaults  # 加上这个可以跳过官方默认源的扫描，提速并减少冲突
+dependencies:
+  - python=3.11
+  - pandas
+  - python-dotenv
+  - pip
+  - pip:
+    - tushare
+    - psycopg2-binary
