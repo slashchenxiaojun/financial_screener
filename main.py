@@ -10,7 +10,8 @@ def interactive_menu():
     # 1. 定义任务映射表 (函数名不要带括号，这样我们可以稍后调用它)
     tasks = {
         "1": {"desc": "同步股票基础信息 (stock_basic)", "func": ml.sync_all_stocks},
-        # "2": {"desc": "同步日线行情 (daily_price)", "func": ml.sync_daily_data}, # 预留扩展
+        "2": {"desc": "同步股票财务数据 (stock_financial_income)", "func": ml.sync_financial_stocks},
+        # "3": {"desc": "同步日线行情 (daily_price)", "func": ml.sync_daily_data}, # 预留扩展
         "Q": {"desc": "退出程序", "func": None}
     }
 

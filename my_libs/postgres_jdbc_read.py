@@ -22,7 +22,7 @@ from typing import Optional, Iterable, List, Tuple, Any, Generator, Dict
 import pandas as pd
 from psycopg2 import sql
 
-from JdbcConnectPool import JdbcConnectPool
+from .jdbc_connect_pool import JdbcConnectPool
 
 logger = logging.getLogger(__name__)
 logger.setLevel(logging.INFO)
